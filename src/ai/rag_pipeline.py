@@ -81,9 +81,6 @@ class RAGPipeline:
         return "\n\n".join(d.page_content for d in docs)
 
 
-
-
-
 #--------------------------------------------------------------------------------------
 # import os
 # from typing import Optional, List

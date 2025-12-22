@@ -14,7 +14,7 @@ graph = build_payroll_graph()
 
 router = APIRouter(prefix="/chat",tags=["Ask AI"])
 
-llm = ChatGroq(model="compound-beta-mini")
+llm = ChatGroq(model="openai/gpt-oss-120b")
 
 @router.post("/ask", status_code=status.HTTP_200_OK)
 def ask_ai(

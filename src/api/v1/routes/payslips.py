@@ -10,7 +10,6 @@ from src.utils.month_utils import MonthEnum
 from src.core.deps import get_current_user, require_permission,require_roles
 from src.schemas.chat_schema import QueryIn
 from src.models.payslip import Payslip
-# from src.service.vectordb_service import delete_payslip_vectors
 from src.models.user import User
 from src.ai.prompt import prompt
 from langchain_groq import ChatGroq
@@ -133,6 +132,8 @@ def get_payslips(
             detail="You are not authorized to view this payslip"
         )
 
+
+
 # ------------------------- Delete Payslip -------------------------
 @router.delete(
     "/delete_payslips/{user_id}/{month}/{year}",
@@ -168,6 +169,14 @@ def delete_payslips(
         "success": True,
         "message": "Payslip deleted successfully"
     }
+
+
+
+
+
+
+
+
 
 
 

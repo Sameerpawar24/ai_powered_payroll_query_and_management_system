@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# VS Code settings
+.vscode/
+
+# Vector DB / temporary storage
+.vector_db/
+.vectorstore/
+vectorstore/vector_db/
+*.sqlite3
+*.bin
+*.lock
+
+
+.env
