@@ -1,0 +1,29 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+SQLAlchemy==1.4.49
+alembic==1.11.1
+python-jose==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.0
+structlog==23.3.0
+psycopg2==2.9.10
+
+# Core
+pydantic>=2.7.4
+
+
+# LangChain + Extensions
+langchain>=1.2.0
+langchain-groq>=1.1.1
+langchain-huggingface>=1.2.0
+
+# HuggingFace & Transformers
+huggingface-hub>=0.36.0
+transformers>=4.57.0
+sentence-transformers>=5.1.2
+
+# Vector stores / embeddings
+faiss-cpu>=1.13.1
+numpy>=1.25,<3
+orjson>=3.11.5
+tqdm>=4.67.1
