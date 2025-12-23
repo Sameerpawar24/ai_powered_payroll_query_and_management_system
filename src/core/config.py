@@ -12,6 +12,11 @@ class Settings(BaseSettings):
     QUAD_DIR: str = os.getenv("CHROMA_DIR", "./vectorstore/vector_db")
     VECTOR_CHUNK_SIZE: int = int(os.getenv("VECTOR_CHUNK_SIZE", "500"))
     VECTOR_CHUNK_OVERLAP: int = int(os.getenv("VECTOR_CHUNK_OVERLAP", "50"))
+    REDIS_HOST: str = "localhost"
+    REDIS_PORT: int = 6380
+    REDIS_DB: int = 0
+    REDIS_TTL: int = 3600   # 1 hour
+
 
     model_config = ConfigDict(env_file=".env", extra="allow")
 
